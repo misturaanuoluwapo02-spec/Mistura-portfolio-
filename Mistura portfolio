@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surajudeen Mistura Anuoluwapo | Graphic Design Portfolio</title>
+  <style>
+    /* ===== GENERAL STYLES ===== */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+
+    nav {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+    }
+
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #111;
+    }
+
+    /* ===== ABOUT ===== */
+    .about p {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .skill {
+      background: white;
+      padding: 15px 25px;
+      border-radius: 5px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* ===== PROJECTS ===== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .project img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project .info {
+      padding: 15px;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-info {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .contact-info a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      background: #000;
+      color: white;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Surajudeen Mistura Anuoluwapo</h1>
+    <p>Graphic Design Intern | Visual Storyteller | Creative Thinker</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I’m <strong>Surajudeen Mistura Anuoluwapo</strong>, a passionate graphic design intern
+      with a love for visual storytelling, color, and composition. I specialize in crafting creative,
+      modern, and user-centered designs that communicate clearly and beautifully. My goal is to keep
+      learning, experimenting, and creating designs that inspire and connect people.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">Adobe Photoshop</div>
+      <div class="skill">Adobe Illustrator</div>
+      <div class="skill">Canva</div>
+      <div class="skill">Brand Identity Design</div>
+      <div class="skill">Typography</div>
+      <div class="skill">Layout Design</div>
+      <div class="skill">Social Media Graphics</div>
+      <div class="skill">Creative Thinking</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250?text=Project+1" alt="Project 1" />
+        <div class="info">
+          <h3>Brand Identity Design</h3>
+          <p>Developed a complete brand identity including logo, color palette, and typography for a start-up business.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250?text=Project+2" alt="Project 2" />
+        <div class="info">
+          <h3>Social Media Campaign</h3>
+          <p>Created an engaging Instagram campaign with consistent visuals and storytelling to boost brand engagement.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x250?text=Project+3" alt="Project 3" />
+        <div class="info">
+          <h3>Poster Design Series</h3>
+          <p>Designed a set of modern posters focused on social impact themes using bold color and minimalism.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <p style="text-align: center; max-width: 700px; margin: auto;">
+      <strong>Graphic Design Intern</strong><br>
+      Creative Studio XYZ | June 2025 – Present<br><br>
+      Collaborated with the creative team to design marketing materials, social media graphics, and brand assets.
+      Supported senior designers in brainstorming sessions and improved visual storytelling techniques through daily practice.
+    </p>
+  </section>
+
+  <section id="education" class="education">
+    <h2>Education</h2>
+    <p style="text-align: center;">
+      Bachelor of Arts in Graphic Design<br>
+      University of Lagos | 2021 – 2025
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Email: <a href="mailto:misturaanuoluwapo@gmail.com">misturaanuoluwapo@gmail.com</a></p>
+      <p>Instagram: <a href="#">@mistura_designs</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/mistura-anuoluwapo</a></p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Surajudeen Mistura Anuoluwapo | Designed with passion 💛
+  </footer>
+
+</body>
+</html>
